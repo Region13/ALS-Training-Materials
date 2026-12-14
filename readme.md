@@ -1,24 +1,40 @@
-# BETA: for Bastrop ISD (v1.0.1, 2026-12-02)
+# Language and Literacy Routines Training App
 
-A beta classroom app from Education Service Center Region 13 for a trial with Bastrop ISD. It supports whole-group and small-group literacy instruction for students with complex needs.
+Version 1.9.0, 2026-12-14
 
-- Meeting (steps 1 to 9)
-- Shared Reading, with The hungry crocodile and teacher upload of other books
+A classroom app from Education Service Center Region 13 (Texas). It helps teachers plan and run whole-group and small-group literacy instruction for students with complex communication needs. Aligned with the Comprehensive Literacy for All framework.
+
+## What is in the app
+
+- Meeting (14 steps)
+- Shared Reading, with *The hungry crocodile* and teacher upload of other books
 - Predictable Chart Writing
 - Expanded Alphabet Knowledge
+- Communication board
+- Custom lesson
 
-English only.
+The app is in English, with Spanish available for many screens.
 
 ## Use
 
-Open the app in Chrome or Edge. To use it without internet, download `index.html` and open it from the computer.
+1. Download `index.html`.
+2. Open it in Chrome or Edge. No installation and no internet connection are needed.
 
-## Student information
+## Privacy
 
-Class names, photos, plans and settings are saved in the browser on the teacher's device. The app does not upload them. Do not add student information to this repository, including backup files, screenshots or issue reports.
+- This edition has no student data. It has no roster, student names, student photos or attendance.
+- Settings, plans, communication board word lists, hot spot boundaries and uploaded book pages are saved in the browser on the teacher's own device. Nothing is uploaded.
+- The page makes no network requests and loads no outside fonts, scripts or images.
+- Teachers should not type student names or other identifying information into plans or comments.
 
-The page requests two fonts from Google Fonts when online.
+## Accessibility
 
-## Rights and credits
+The app is built to meet WCAG 2.1 and 2.2 level AA. Automated scans show one documented exception: the inline story letters in two screens are small targets inside a sentence. Screen reader testing has begun and a full test is planned.
 
-This is a beta for trial use. ESC 13 has not yet set a license for its own code and text. Third-party material remains under its own license, listed in [credits.md](credits.md).
+## Sources and license
+
+Third-party material is listed in `credits.md`. ESC 13 has not yet set a license for its own code and text.
+
+## Contact
+
+Education Service Center Region 13, Austin, Texas.
